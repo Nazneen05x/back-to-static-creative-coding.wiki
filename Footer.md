@@ -1,7 +1,8 @@
 
 ```html
 <footer>
-  <section>
+  <section class="footer_info">
+  <article>
     <img src="/visual-thinking-logo-footer.svg" alt="footerlogo" />
   </section>
 
@@ -15,13 +16,20 @@
     </ul>
 
 
-    <ul>
+    <ul class="ulsocials">
       <h4>Contact</h4>
-      <li><img src="/instagram.svg" alt="instagramlogo" /></li>
-      <li><img src="/youtube.svg" alt="youtubelogo" /></li>
-      <li><img src="/linkedin.svg" alt="linkedinlogo" /></li>
+      <li>
+      <img class="logoimg" src="/instagram.svg" alt="instagramlogo" />
+      </li>
+      <li>
+      <img class="logoimg" src="/youtube.svg" alt="youtubelogo" />
+      </li>
+      <li>
+      <img class="logoimg" src="/linkedin.svg" alt="linkedinlogo" />
+      </li>
       <h5>© Charley Muhren, 2022</h5>
     </ul>
+  </article>
   </section>
 </footer>
 ```
