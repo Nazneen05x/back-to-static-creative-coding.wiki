@@ -4,6 +4,18 @@
 <img width="450" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/bc42d337-8fbc-448c-8f94-6ab08b0653b7">
 
 
+## Break-down schets - footer desktop
+
+
+<img width="200" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/a6f0324e-fc34-489e-8ba8-c7f65adcc270">
+
+<img width="200" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/a35af3e6-07d5-4544-8405-f99badcd7dfe">
+
+
+<img width="200" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/07f7595b-75bc-49e6-8546-ba553733fbdd">
+
+<img width="400" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/eb28bcac-092a-4ee5-87e1-137fcbe65122">
+
 
 
 ## Probleem code - footer desktop
@@ -64,16 +76,5 @@
   }
 ```
 
-## Break-down schets - footer desktop
-
-
-<img width="200" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/a6f0324e-fc34-489e-8ba8-c7f65adcc270">
-
-<img width="200" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/a35af3e6-07d5-4544-8405-f99badcd7dfe">
-
-
-<img width="200" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/07f7595b-75bc-49e6-8546-ba553733fbdd">
-
-<img width="400" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/eb28bcac-092a-4ee5-87e1-137fcbe65122">
 
 
