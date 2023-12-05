@@ -40,25 +40,18 @@
 
 ```css
  @media only screen and (min-width: 900px) {
-    footer {
+    footer article {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .ulsocials {
       display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 8em;
     }
 
-    .logoimglist {
-      display: flex;
-      justify-content: space-evenly;
-      margin-left: -2em;
+    .logoimg {
+      margin-right: 1em;
     }
 
-    ul {
-      line-height: 1.5em;
-    }
-
-    .ullinks {
-      margin-left: -5em;
-    }
   }
 ```
