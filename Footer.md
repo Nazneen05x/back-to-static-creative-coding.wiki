@@ -1,5 +1,5 @@
 
-##  footer html code desktop
+##  Footer html code desktop
 
 ```html
 <footer>
