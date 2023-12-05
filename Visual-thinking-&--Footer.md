@@ -7,7 +7,7 @@
 
 
 
-##  Footer html code desktop
+##  Footer html code desktop - oude (probleem) versie.
 
 ```html
 <footer>
@@ -44,7 +44,7 @@
   </section>
 </footer>
 ```
-## Footer mediaquery code desktop
+## Footer mediaquery code desktop - oude (probleem) versie.
 
 ```css
  @media only screen and (min-width: 900px) {
