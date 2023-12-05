@@ -20,13 +20,13 @@
     <ul class="ulsocials">
       <h4>Contact</h4>
       <li>
-      <img class="logoimg" src="/instagram.svg" alt="instagramlogo" />
+       <img class="logoimg" src="/instagram.svg" alt="instagramlogo" />
       </li>
       <li>
-      <img class="logoimg" src="/youtube.svg" alt="youtubelogo" />
+       <img class="logoimg" src="/youtube.svg" alt="youtubelogo" />
       </li>
       <li>
-      <img class="logoimg" src="/linkedin.svg" alt="linkedinlogo" />
+       <img class="logoimg" src="/linkedin.svg" alt="linkedinlogo" />
       </li>
       <h5>© Charley Muhren, 2022</h5>
     </ul>
