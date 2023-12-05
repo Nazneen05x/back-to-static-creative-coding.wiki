@@ -37,3 +37,28 @@
 </footer>
 ```
 ## Footer mediaquery code desktop
+
+```css
+ @media only screen and (min-width: 900px) {
+    footer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8em;
+    }
+
+    .logoimglist {
+      display: flex;
+      justify-content: space-evenly;
+      margin-left: -2em;
+    }
+
+    ul {
+      line-height: 1.5em;
+    }
+
+    .ullinks {
+      margin-left: -5em;
+    }
+  }
+```
