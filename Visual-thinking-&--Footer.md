@@ -6,7 +6,7 @@
 
 
 
-## Probleem code - Footer desktop
+## Probleem code - footer desktop
 ##  Html
 
 ```html
