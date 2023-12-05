@@ -1,4 +1,6 @@
 
+##  footer html code desktop
+
 ```html
 <footer>
   <section class="footer_info">
