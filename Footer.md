@@ -3,9 +3,11 @@
 <footer>
   <section class="footer_info">
   <article>
-    <img src="/visual-thinking-logo-footer.svg" alt="footerlogo" />
-
-
+    <img 
+     class="footerimg"
+     src="/visual-thinking-logo-footer.svg" 
+     alt="footerlogo" 
+     />
 
 
     <ul>
@@ -14,7 +16,6 @@
       <li>Tekemethodes</li>
       <li>Kennisclips</li>
     </ul>
-
 
     <ul class="ulsocials">
       <h4>Contact</h4>
