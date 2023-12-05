@@ -1,7 +1,7 @@
 
 
 
-<img width="600" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/bc42d337-8fbc-448c-8f94-6ab08b0653b7">
+<img width="500" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/bc42d337-8fbc-448c-8f94-6ab08b0653b7">
 
 
 
