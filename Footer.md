@@ -4,10 +4,10 @@
   <section class="footer_info">
   <article>
     <img src="/visual-thinking-logo-footer.svg" alt="footerlogo" />
-  </section>
 
 
-  <section>
+
+
     <ul>
       <li>Over</li>
       <li>Artikelen</li>
