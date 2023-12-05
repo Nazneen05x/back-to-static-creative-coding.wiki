@@ -36,3 +36,4 @@
   </section>
 </footer>
 ```
+## Footer mediaquery code desktop
