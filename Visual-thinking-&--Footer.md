@@ -64,4 +64,4 @@
   }
 ```
 
-## Break-down schets - footer dekstop
+## Break-down schets - footer desktop
