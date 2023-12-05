@@ -7,7 +7,7 @@
 
 
 ## Probleem code - footer desktop
-##  Html
+###  Html
 
 ```html
 <footer>
@@ -44,7 +44,7 @@
   </section>
 </footer>
 ```
-## CSS @media query
+### CSS @media query
 
 ```css
  @media only screen and (min-width: 900px) {
