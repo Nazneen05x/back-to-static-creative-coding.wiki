@@ -44,7 +44,7 @@
   </section>
 </footer>
 ```
-## CSS Media queries
+## CSS @media query
 
 ```css
  @media only screen and (min-width: 900px) {
