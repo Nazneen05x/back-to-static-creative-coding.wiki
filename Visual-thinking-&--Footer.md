@@ -76,3 +76,44 @@
 
 <img width="400" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/eb28bcac-092a-4ee5-87e1-137fcbe65122">
 
+## Oplossing code - footer desktop
+
+```html
+<footer>
+  <img
+    class="footerimg"
+    src="/visual-thinking-logo-footer.svg"
+    alt="footerlogo"
+  />
+
+
+  <ul class="ullinks">
+    <li>Over</li>
+    <li>Artikelen</li>
+    <li>Tekenmethodes</li>
+    <li>Kennisclips</li>
+  </ul>
+
+
+  <section>
+    <h4>Contact</h4>
+
+
+    <ul class="logoimglist">
+      <li>
+        <img class="logoimg" src="/instagram.svg" alt="instagramlogo" />
+      </li>
+      <li>
+        <img class="logoimg" src="/youtube.svg" alt="youtubelogo" />
+      </li>
+      <li>
+        <img class="logoimg" src="/linkedin.svg" alt="linkedinlogo" />
+      </li>
+    </ul>
+
+
+    <h5>© Charley Muhren, 2022</h5>
+  </section>
+</footer>
+```
+
