@@ -84,6 +84,8 @@
 
 ### Oplossing code - footer desktop
 
+###  Html
+
 ```html
 <footer>
   <img
@@ -122,6 +124,8 @@
   </section>
 </footer>
 ```
+
+### CSS @media query
 
 ```css
   @media only screen and (min-width: 900px) {
