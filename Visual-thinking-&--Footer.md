@@ -15,6 +15,7 @@
 
 <img width="400" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/eb28bcac-092a-4ee5-87e1-137fcbe65122">
 
+# Code footer
 
 ## Probleem code - footer desktop
 ###  Html
