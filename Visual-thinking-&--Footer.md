@@ -79,7 +79,7 @@
 ***
 
 
-## Oplossing code - footer desktop
+### Oplossing code - footer desktop
 
 ```html
 <footer>
