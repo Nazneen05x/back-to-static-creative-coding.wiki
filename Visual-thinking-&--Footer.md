@@ -14,7 +14,7 @@
 
 <img width="200" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/07f7595b-75bc-49e6-8546-ba553733fbdd">
 
-### Nazneen (mij) break-down schets 
+### Nazneen (mijn) break-down schets 
 
 <img width="400" alt="Scherm­afbeelding 2023-12-05 om 22 10 22" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/eb28bcac-092a-4ee5-87e1-137fcbe65122">
 
