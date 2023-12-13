@@ -157,4 +157,4 @@
 
 ## Eindresultaat
 
-<img width="600" alt="Scherm­afbeelding 2023-12-07 om 15 06 25" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/0ae61628-4110-48de-836c-9f9a270d4e07">
+<img width="900" alt="Scherm­afbeelding 2023-12-07 om 15 06 25" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/0ae61628-4110-48de-836c-9f9a270d4e07">
